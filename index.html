@@ -19,6 +19,9 @@ Select TWO Additional Features to Add
 <head>
   <title>Unit 5 Project</title>
   <meta charset="utf-8">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Oregano:ital@0;1&display=swap" rel="stylesheet">
   <style>
 
 body {
@@ -60,23 +63,51 @@ body {
 }
 
 .flip-card-back {
-  background-color: #2980b9;
+  background-color: #ecd506;
   color: white;
   transform: rotateY(180deg);
   overflow: scroll;
 }
 
 .invite {
-  background-color: aqua;
+  
   justify-content: center;
 }
 
 #mystery {
  padding-top: 50px;
 }
+
+h1 {
+  color: aliceblue;
+  font-family: oregano;
+  size: 200px;
+  text-decoration:underline;
+}
+
+.oregano-regular {
+  font-family: "Oregano", cursive;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.oregano-regular-italic {
+  font-family: "Oregano", cursive;
+  font-weight: 400;
+  font-style: italic;
+}
+
+.button {
+  background-color: aqua;
+  width: 100px;
+  justify-self: center;
+}
+
+#buttontext {}
+
   </style>
 </head>
-<body>
+<body style="background-image: url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQHkHySzZn23Xr9GgOsDjfF9_gbeDBTRDWnTG2OxgCHP2EOPzSjMAvYxnI&s=10);">
 <center><div class="invite">
   <h1>You're invited...</h1>
 <div class="flip-card">
@@ -87,7 +118,7 @@ body {
     <div class="flip-card-back">
       <h1>🎊Milo's New Years Bash!🎊</h1> 
       <img src="PXL_20241020_155736735.PORTRAIT copy.jpg" height="300px">
-      <p>Look how happy he is!</p>
+      <div class="button"><p id="buttontext"><a href="invite.html">Tell me more!</a></p></div>
     </div>
   </div>
 </div>
