@@ -19,80 +19,63 @@ Select TWO Additional Features to Add
 <head>
   <title>Unit 5 Project</title>
   <meta charset="utf-8">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Oregano:ital@0;1&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Jersey+10&display=swap" rel="stylesheet">
   <style>
 
-body {
-  font-family: Arial, Helvetica, sans-serif;
+h1 {
+  color: aliceblue;
+  justify-self: center;
+  font-family: oregano;
+  font-size: 80px;
 }
 
-.flip-card {
-  background-color: transparent;
-  width: 300px;
-  height: 450px;
-  perspective: 1000px;
+h3 {
+  color: aliceblue;
 }
 
-.flip-card-inner {
-  position: relative;
-  width: 100%;
-  height: 100%;
-  text-align: center;
-  transition: transform 0.6s;
-  transform-style: preserve-3d;
-  box-shadow: 0 4px 8px 0 rgba(0,0,0,0.2);
+p {
+  color: aliceblue;
 }
 
-.flip-card:hover .flip-card-inner {
-  transform: rotateY(180deg);
+.oregano-regular {
+  font-family: "Oregano", cursive;
+  font-weight: 400;
+  font-style: normal;
 }
 
-.flip-card-front, .flip-card-back {
-  position: absolute;
-  width: 100%;
-  height: 100%;
-  -webkit-backface-visibility: hidden;
-  backface-visibility: hidden;
+.oregano-regular-italic {
+  font-family: "Oregano", cursive;
+  font-weight: 400;
+  font-style: italic;
 }
 
-.flip-card-front {
-  background-color: #bbb;
-  color: rgb(15, 15, 15);
+.about {
+  display: flex;
+justify-content:space-around;
+align-items:center;
+margin: 10px;
 }
 
-.flip-card-back {
-  background-color: #ecd506;
-  color: white;
-  transform: rotateY(180deg);
-  overflow: scroll;
-}
-
-.invite {
-  background-image: url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQHkHySzZn23Xr9GgOsDjfF9_gbeDBTRDWnTG2OxgCHP2EOPzSjMAvYxnI&s=10);
-  justify-content: center;
-}
-
-#mystery {
- padding-top: 50px;
+.biography {
+  margin: 10px;
+  font-family: "Jersey 10", sans-serif;
+  font-size: 30px;
+  font-style: normal;
 }
 
   </style>
 </head>
 <body style="background-color: black;">
-<center><div class="invite">
-  <h1 id="colorin">You're invited...</h1>
-<div class="flip-card">
-  <div class="flip-card-inner">
-    <div class="flip-card-front">
-      <img src="https://kaceymusgraves.com/cdn/shop/files/KACEY-00021-_Mystery-Products-Mocks_-02Opt4.png?v=1795392990&width=1000" alt="Avatar" style="width:300px;height:300px;" id="mystery">
-    </div>
-    <div class="flip-card-back">
-      <h1>🎊Milo's New Years Bash!🎊</h1> 
-      <img src="PXL_20241020_155736735.PORTRAIT copy.jpg" height="300px">
-      <p><a href="invite.html">Tell me more!</a></p>
-    </div>
-  </div>
-</div>
-</div></center>
+<h1>Milo's New Years Eve Bash</h1>
 
+
+<div class="about">
+  <img src="miloalert.jpg", height="350px">
+  <div class="biography"><h3>Who is Milo?</h3>
+  <p>Milo is my beautiful 15 year old maine coon. He's originally from Maryland, but when he was a kitten someone abandoned him on our doorstep. Because of this, we have no idea what his birthday is, so we celebrate it on New Years </p></div>
+</div>
 </body>
 </html>
