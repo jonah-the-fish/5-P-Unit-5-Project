@@ -5,8 +5,8 @@ Requirements
 [  ] Three Images
 
 Select TWO Additional Features to Add  
-[ no ] Feature 1 - Flexbox
-[ no ] Feature 2 - Flip Card
+[ yes ] Feature 1 - Flexbox
+[ yes ] Feature 2 - Flip Card
 [ no ] Feature 3 - Animation
 [ no ] Feature 4 - Linear Gradient
 [ no ] Feature 5 - Use <details> and <summary>
@@ -57,6 +57,8 @@ p {
 justify-content:space-around;
 align-items:center;
 margin: 10px;
+padding: 40px;
+border: 10px ridge blueviolet;
 }
 
 .biography {
@@ -66,16 +68,77 @@ margin: 10px;
   font-style: normal;
 }
 
+.photo {
+  border: 10px ridge brown;
+}
+
+.bold {
+  font-style: italic;
+}
+
+.warning {
+  color: red;
+  font-family: "Jersey 10", sans-serif;
+  font-size: 100px;
+  text-transform: uppercase;
+}
+
+@keyframes myAnimation {
+  from {
+    transform: scale(1.93);
+  }
+  14% {
+    transform: scale(2.13);
+  }
+  28% {
+    transform: scale(2.59);
+  }
+  42% {
+    transform: scale(3.68);
+  }
+  70% {
+    transform: scale(3.55);
+  }
+}
+
+.animated-element {
+  animation-name: myAnimation;
+  animation-duration: 2.1s;
+  animation-timing-function: ease;
+  animation-delay: 0s;
+  animation-iteration-count: infinite;
+  animation-direction: normal;
+  animation-fill-mode: none;
+  animation-play-state: running;
+}
+
+/* @media (prefers-reduced-motion: reduce) {
+  .animated-element {
+    animation: none;
+  }
+} */
+
   </style>
 </head>
-<body style="background-color: black;">
+<body style="background-image: url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSMQ9I-O5J8fm3nI8M0oSmgReYO4jV--ehFgAxFdBfzrdJHVLNHaaciVM0y&s=10)";>
 <h1>Milo's New Years Eve Bash</h1>
 
 
 <div class="about">
-  <img src="miloalert.jpg", height="350px">
+  <img src="miloalert.jpg", height="350px", class="photo">
   <div class="biography"><h3>Who is Milo?</h3>
-  <p>Milo is my beautiful 15 year old maine coon. He's originally from Maryland, but when he was a kitten someone abandoned him on our doorstep. Because of this, we have no idea what his birthday is, so we celebrate it on New Years </p></div>
+  <p>Milo is my beautiful 15 year old maine coon. He's originally from Maryland, but when he was a kitten someone abandoned him on our doorstep. Because of this, we have no idea what his birthday is, so we celebrate it on New Years. As a result, he takes the holiday VERY seriously. </p></div>
 </div>
+
+
+<div class="about">
+  <div class="biography">
+    <h3>How do I get to this party?</h3>
+    <p>The venue of Milo's party changes every year, but it's usually outside because he is a cat. Please know, <span class="bold">Milo is very protective</span> of his territory, so don't even think of bringing another cat with you. Consider bringing a can of cat food to show your respect to Milo on arrival.</p>
+  </div>
+  <img src="milooutside.jpg", height="350px", class="photo">
+</div>
+<center><h2 class="warning animated-element">A big warning</h2></center>
+<p class="biography">Milo <span class="bold">IS A CAT</span>, so he has a REALLY hard time staying awake. </p>
 </body>
 </html>
